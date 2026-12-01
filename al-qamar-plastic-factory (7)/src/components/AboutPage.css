@@ -1,0 +1,53 @@
+/* Google Fonts - Cairo for Saudi Market */
+@import url('https://drive.google.com/file/d/1JqjN2tP7Ymc-QV_RECF8qjhdhiIvMtHc/view?usp=sharing');
+
+.about-page {
+    font-family: 'Cairo', sans-serif;
+    color: #333;
+    line-height: 1.8;
+}
+
+.description-text {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.card {
+    transition: transform 0.3s ease, shadow 0.3s ease;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 5vw, 3rem); /* Responsive Title */
+}
+
+h2 {
+    color: #D4A373;
+    font-weight: 700;
+}
+
+.bg-primary {
+    background-color: #2a1d15 !important; /* Theme brown */
+}
+
+.btn-lg {
+    padding: 15px 40px;
+    border-radius: 50px;
+}
+
+/* SEO Optimization for Image Alt or invisible text if needed */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
